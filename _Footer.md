@@ -1,0 +1,1 @@
+Copyright James Trageser X.com/jtrag - All rights reserved. No license whatsoever.  Strictly reserved for James Trageser for submission to Clayton mathematics Institute as solution to Millennium prize problems.
